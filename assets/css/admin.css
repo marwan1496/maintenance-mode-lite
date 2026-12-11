@@ -1,0 +1,15 @@
+.mmlite-wrap .mmlite-status{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:20px 0;padding:24px 28px;background:#fff;border:1px solid #c3c4c7;border-left-width:4px;border-radius:4px}
+.mmlite-status.is-on{border-left-color:#d63638}
+.mmlite-status.is-off{border-left-color:#00a32a}
+.mmlite-status h2{margin:8px 0 4px;padding:0;font-size:20px}
+.mmlite-status p{margin:0;color:#50575e}
+.mmlite-pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;background:#f0f0f1;color:#50575e}
+.mmlite-status.is-on .mmlite-pill{background:#fcf0f1;color:#8a2424}
+.mmlite-status.is-off .mmlite-pill{background:#edfaef;color:#007017}
+.mmlite-status-actions{display:flex;gap:8px;align-items:center}
+.mmlite-card{max-width:900px;padding:8px 28px 12px;background:#fff;border:1px solid #c3c4c7;border-radius:4px}
+.mmlite-card>h2{margin:20px 0 0;padding-top:16px;font-size:15px;border-top:1px solid #f0f0f1}
+.mmlite-card>h2:first-of-type{border-top:0;padding-top:0}
+.mmlite-colors{display:flex;gap:24px;flex-wrap:wrap}
+.mmlite-colors label{display:inline-flex;align-items:center;gap:8px}
+.mmlite-colors input[type=color]{width:40px;height:32px;padding:2px;border:1px solid #8c8f94;border-radius:4px;background:#fff}
